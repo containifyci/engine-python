@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi[standard]>=0.165.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [tool.setuptools]
